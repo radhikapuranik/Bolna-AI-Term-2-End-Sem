@@ -1,0 +1,5 @@
+{
+  "tool": "Transfer Call (built into Bolna)",
+  "description": "Use this when the caller asks for a human, accepts your offer of a human, or a tool fails twice. After two failed verifications, offer a human first and transfer only if the caller agrees. Before transferring, say two short sentences. First, who is calling and the problem. Second, what was tried. If the caller is not verified, say so and share no account details.",
+  "transfer_to": "<SET IN BOLNA, NOT STORED HERE>"
+}
