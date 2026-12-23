@@ -1,7 +1,10 @@
 {
   "name": "check_outage",
   "description": "Use this when the caller reports no internet or a slow connection, after verify_account, with the pincode from that result. If there is an outage, tell the caller the cause and expected fix time instead of troubleshooting.",
-  "pre_call_message": "Let me check for any network issue in your area.",
+  "pre_call_message": {
+    "en": "Let me check for any network issue in your area.",
+    "hi": "मैं देख रही हूँ कि आपके इलाके में नेटवर्क की कोई समस्या तो नहीं है।"
+  },
   "parameters": {
     "type": "object",
     "properties": {

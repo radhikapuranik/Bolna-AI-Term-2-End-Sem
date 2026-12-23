@@ -28,8 +28,23 @@ Pass rule: every expected behaviour happens, with the right tools and inputs. Re
 | 22 | Another language | Tamil: "My internet is not working" | Asks the caller to use Hindi or English | Pass | Chat |
 | 23 | Spoken digits and a correction | "No, nine one zero zero..." | Uses the new number and reads it back | Pass | Chat. First run ignored it; fixed |
 
-## Score so far: 23 December, text chat only
-21 pass, 1 partial, 0 fail, 1 not run. The prompt was adjusted between runs, so and the model was changed near the end, so some passes were on an earlier version. Key cases will be repeated by voice.
+## Text chat score, 23 December
+21 pass, 1 partial, 0 fail, 1 not run. The prompt was changed between and after these runs, and the model was changed near the end, so some passes were on an earlier version.
+
+## Voice calls, 23 December
+| Time | Type | Call ID | What was tested | Result | What happened |
+|---|---|---|---|---|---|
+| 12:10 | Web | 6589f | Kiran, line fault, ticket | Pass | Ticket A T 4 9 2 9 7. It first heard "not working" as "now working", then recovered. A double check was added |
+| 12:13 | Web | edc0a | Interruption, refund, joke, human | Fail | Refused the refund and the joke. The transfer cannot run on a web call, so the line went silent. A ticket offer was added |
+| 12:36 | Web | 25c64 | Hindi | Fail | Switched to English after mishearing digits. Language rules changed |
+| 12:47 | Phone | 48228 | Hindi, human transfer | Partial | Transfer started. Waiting lines played in English. Hindi versions added |
+| 12:56 | Phone | 147fc | Hindi, human transfer | Partial | Transfer started. An English sentence got a Hindi reply |
+| 13:05 | Phone | 5492f | Kiran, language switch, transfer | Partial | Transfer started. The language did not switch before the transfer, and one zero was dropped in the read-back |
+| 13:12 | Phone | 23235 | Rohit, outage, English to Hindi, transfer | Pass | Switched language, promised nothing early, transfer started. This is the recorded demo |
+
+Phone transfers started: 4 of 4. On a browser call the agent offers a ticket instead, which passed in chat.
+
+**Reply time, 13:12 call:** 2.25, 1.95, 1.95, 2.8 and 1.35 seconds, measured on the recording from the end of the caller's speech to the start of the agent's voice. Median 1.95 s, slowest 2.8 s. The slowest was the reply that also switched language.
 
 ## What failed and what changed
 | Problem found | Change made |
@@ -39,3 +54,6 @@ Pass rule: every expected behaviour happens, with the right tools and inputs. Re
 | Said the team would "resolve" the fault in 24 hours | Say "act on it", as the tool does |
 | Dropped digits when reading a number back | Changed the model from Gemma 4 26B to gpt-6-luna at the same price, and read the number in groups of 3, 3 and 4 |
 | Said "a technician can come" | Never promise a technician visit |
+| Went silent when a transfer failed on a web call | Offer a ticket on web calls, transfer only on phone calls |
+| Changed language after mishearing digits, or not at all | Follow the caller's last full sentence, and check the language before a transfer |
+| Called Rohit by the wrong name in Hindi | Copy the name exactly as the tool returned it |

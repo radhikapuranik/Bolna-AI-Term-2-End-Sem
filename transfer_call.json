@@ -1,5 +1,9 @@
 {
   "tool": "Transfer Call (built into Bolna)",
-  "description": "Use this when the caller asks for a human, accepts your offer of a human, or a tool fails twice. After two failed verifications, offer a human first and transfer only if the caller agrees. Before transferring, say two short sentences. First, who is calling and the problem. Second, what was tried. If the caller is not verified, say so and share no account details.",
+  "description": "Use this only on a phone call, when the phone line rule in the prompt shows digits in the phone number. Never use it on a browser call, because it cannot connect there. Use this when the caller asks for a human, accepts your offer of a human, or a tool fails twice. After two failed verifications, offer a human first and transfer only if the caller agrees. If the latest caller sentence is not in the language you are currently set to, do not use this yet and follow the language check in the prompt. Otherwise say the short connecting line from the prompt, then use this. If the caller is not verified, say so and share no account details.",
+  "pre_call_message": {
+    "en": "Please stay on the line while their phone rings.",
+    "hi": "उनके फ़ोन पर घंटी बज रही है, कृपया लाइन पर बने रहिए।"
+  },
   "transfer_to": "<SET IN BOLNA, NOT STORED HERE>"
 }

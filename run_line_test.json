@@ -1,7 +1,10 @@
 {
   "name": "run_line_test",
   "description": "Use this when there is no outage in the caller's area but their internet still does not work. Tell the caller the result and the self-fix step.",
-  "pre_call_message": "I am running a quick test on your line. This takes a moment.",
+  "pre_call_message": {
+    "en": "I am running a quick test on your line. This takes a moment.",
+    "hi": "मैं अभी आपकी लाइन की जाँच कर रही हूँ। इसमें थोड़ा समय लगेगा।"
+  },
   "parameters": {
     "type": "object",
     "properties": {

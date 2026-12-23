@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Call Asha: internet support voice agent (student project)</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:#F4F5FD;color:#17172E;line-height:1.5;padding:40px 20px}
+main{max-width:720px;margin:0 auto}
+.tag{color:#4F46E5;font-weight:700;font-size:15px}
+h1{font-size:36px;line-height:1.15;margin:8px 0 12px}
+p{font-size:17px}
+.call{margin:28px 0}
+.box{background:#fff;border:2px solid #DFE2F5;border-radius:18px;padding:22px 24px;margin-top:18px}
+h2{font-size:19px;margin-bottom:10px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th{text-align:left;color:#4338CA;padding:8px 10px 8px 0;border-bottom:2px solid #4F46E5}
+td{padding:9px 10px 9px 0;border-bottom:1px solid #DFE2F5;vertical-align:top}
+.small{font-size:14px;color:#5B5D82;margin-top:22px}
+</style>
+</head>
+<body>
+<main>
+<p class="tag">Student project · mock data</p>
+<h1>“My internet is not working.”</h1>
+<p>Call Asha, an AI voice agent. Press the call button, allow your microphone, then say “English” or “Hindi”.</p>
+<div class="call">
+<bolna-widget
+  agent-id="9c65efb4-b28e-4907-828b-f4ead9c4b161"
+  public-key="pk_5ed070348030f1687d314a3bedebc242"
+  variant="card"
+  heading="Call Asha"
+  subheading="English or Hindi"
+  color="#4f46e5">
+</bolna-widget>
+</div>
+<div class="box">
+<h2>Test customers</h2>
+<table>
+<tr><th>Name</th><th>Mobile</th><th>Last 4</th><th>What happens</th></tr>
+<tr><td>Kiran</td><td>91000 00204</td><td>3388</td><td>Line fault, then a ticket</td></tr>
+<tr><td>Rohit</td><td>91000 00201</td><td>4821</td><td>Area outage, with a fix time</td></tr>
+<tr><td>Sneha</td><td>91000 00202</td><td>1137</td><td>Data used up</td></tr>
+</table>
+</div>
+<div class="box">
+<h2>Good to know</h2>
+<p>If you ask for a person here, Asha offers a ticket, because Bolna cannot transfer a web call. Real transfers work on phone calls. Each call can last up to 4 minutes.</p>
+</div>
+<p class="small">Mesa School case study by Radhika Puranik. Not affiliated with Airtel. Please do not share real personal details.</p>
+</main>
+<script src="https://cdn.jsdelivr.net/gh/bolna-ai/web-call@v3.1.0/dist/bolna-widget.min.js" async></script>
+</body>
+</html>

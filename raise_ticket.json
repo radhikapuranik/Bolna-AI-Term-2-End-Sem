@@ -1,7 +1,10 @@
 {
   "name": "raise_ticket",
-  "description": "Call this only after you have read the ticket summary to the caller and they have said a clear yes to raising it. Maybe, silence or an unclear reply is not a yes. Use it when the problem is not solved after the outage check, line test and self-fix step, or the caller asks for a technician or a ticket. If the caller asks for a human, do not call this. Use Transfer Call instead. After success, read the ticket number back slowly.",
-  "pre_call_message": "I am raising a ticket for our technical team now.",
+  "description": "Call this only after you have read the ticket summary to the caller and they have said a clear yes to raising it. Maybe, silence or an unclear reply is not a yes. Use it when the problem is not solved after the outage check, line test and self-fix step, or the caller asks for a technician or a ticket. If the caller asks for a human on a phone call, use Transfer Call instead. On a browser call, use this and say in the summary that the caller wants a person to call them. After success, read the ticket number back slowly.",
+  "pre_call_message": {
+    "en": "I am raising a ticket for our technical team now.",
+    "hi": "ठीक है, मैं आपका टिकट बना रही हूँ।"
+  },
   "parameters": {
     "type": "object",
     "properties": {
